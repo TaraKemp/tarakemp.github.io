@@ -254,7 +254,7 @@
 				} else if (k == 4) {
 					if (partition[0] == partition[1] && partition[0] == partition[2]) {
 						solvable = 1;
-					} else if (partition[1] == partition[2] && partition[1] == partition[3]) {
+					} else if (partition[1] == partition[2] && partition[1] == partition[3] && partition[0] <= 2*partition[1]) {
 						solvable = 1;
 					}
 				} else if (k == 5) {
