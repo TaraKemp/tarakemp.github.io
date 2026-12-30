@@ -217,6 +217,7 @@
 					partition.push(Math.floor(Math.random() * 3)+1);
 				}
 				partition.sort(function(a, b){return b-a});
+				partition = [3,1,1,1];
 				let n = 0;
 				for (let i = 0; i < k; i++) {
 				  n += partition[i];
